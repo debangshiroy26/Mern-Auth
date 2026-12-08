@@ -1,5 +1,5 @@
 import bcrypt from "bcryptjs";
-import { JsonWebTokenError } from "jsonwebtoken";
+import jwt from "jsonwebtoken";
 import userModel from "../models/userModel.js";
 
 export const register = async (req, res) => {
@@ -37,7 +37,7 @@ export const register = async (req, res) => {
   }
 };
 
-export const login = async () => {
+export const login = async (req, res) => {
   const { email, password } = req.body;
 
   if (!email || !password) {
