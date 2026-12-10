@@ -11,7 +11,7 @@ const Header = () => {
       />
 
       <h1 className="flex items-center gap-2 text-xl sm:text-3xl font-medium mb-2">
-        Hey Developer{" "}
+        Hey Developer
         <img className="w-8 aspect-square" src={assets.hand_wave} alt="" />
       </h1>
 
