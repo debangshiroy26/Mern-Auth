@@ -13,12 +13,12 @@ connectDB();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://mern-auth-backend-rho-five.vercel.app",
+  "https://mern-auth-livid-nine.vercel.app",
 ];
 
+app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(express.json());
 app.use(cookieParser());
-app.use(cors({ origin: allowedOrigins, credentials: true }));
 
 // API Endpoints
 app.get("/", (req, res) => res.send("API Working"));
