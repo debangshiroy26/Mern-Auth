@@ -16,13 +16,13 @@ const allowedOrigins = [
   "https://mern-auth-livid-nine.vercel.app",
 ];
 
-app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(express.json());
 app.use(cookieParser());
+app.use(cors({ origin: allowedOrigins, credentials: true }));
 
 // API Endpoints
-app.get("/", (req, res) => res.send("API Working"));
 app.use("/api/auth", authRouter);
 app.use("/api/user", userRouter);
+app.get("/", (req, res) => res.send("API Working"));
 
 app.listen(port, () => console.log(`Server started on PORT:${port}`));
